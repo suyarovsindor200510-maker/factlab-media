@@ -5630,6 +5630,10 @@ assets/tr2/uz09.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/tr2/uz10.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/tr2/uz11.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/tr2/uz12.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
+assets/korea-journey/s1.png ok
+assets/korea-journey/s2.png ok
+assets/korea-journey/s3.png ok
+assets/korea-journey/s4.png ok
 assets/tr4/as01.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/tr4/as02.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/tr4/as03.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
@@ -5662,6 +5666,8 @@ assets/vt/A.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/vt/B.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/vt/C.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/vt/D.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
+assets/korea-journey/s5.jpg ok
+assets/korea-journey/s6.jpg ok
 assets/tr3/l02.mp3 FAILED 22 curl: (22) The requested URL returned error: 400
 assets/miya/cv_test_big.png FAILED 22 curl: (22) The requested URL returned error: 403
 assets/tel/chet/dil_sheet.png FAILED 22 curl: (22) The requested URL returned error: 403
